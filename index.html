@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111116"><meta name="description" content="ALBERT-KA BIRTHDAY : découvrez et partagez les beaux moments de célébration.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css">
+<title>ALBERT-KA BIRTHDAY</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="logo">AK</span><span>ALBERT-KA <b>BIRTHDAY</b></span></a><button class="small-btn" id="publishTop">＋ Publier</button></header>
+<main>
+<section class="hero"><p class="eyebrow">LES MOMENTS QUI NOUS RASSEMBLENT</p><h1>Vos célébrations.<br><span>Vos souvenirs.</span></h1><p class="lead">Anniversaires, mariages, fiançailles, diplômes et autres beaux événements. Découvrez les vidéos et partagez gratuitement.</p><button class="primary" id="publishHero">＋ Publier une vidéo</button></section>
+<section class="feed"><div class="section-head"><div><p class="eyebrow">À DÉCOUVRIR</p><h2>Les dernières célébrations</h2></div><span class="free">Accès gratuit</span></div><div class="empty"><div class="play">▶</div><h3>Les premières vidéos arrivent bientôt</h3><p>Les vidéos apparaîtront ici après validation.</p></div></section>
+<section class="how"><p class="eyebrow">SIMPLE ET OUVERT À TOUS</p><h2>Comment ça marche ?</h2><div class="steps"><article><b>01</b><h3>Regardez</h3><p>Les vidéos sont accessibles sans inscription.</p></article><article><b>02</b><h3>Réagissez</h3><p>Aimez, commentez et partagez gratuitement.</p></article><article><b>03</b><h3>Publiez</h3><p>Choisissez une vidéo de 1 à 60 secondes et payez par Orange Money.</p></article></div></section>
+</main>
+<footer><strong>ALBERT-KA BIRTHDAY</strong><p>Une plateforme dédiée aux beaux souvenirs.</p><small>© <span id="year"></span> ALBERT-KA</small></footer>
+<dialog id="publishDialog"><form id="publishForm"><div class="dialog-head"><div><p class="eyebrow">VOTRE SOUVENIR</p><h2>Proposer une vidéo</h2></div><button type="button" class="close" id="closeDialog">×</button></div>
+<p class="notice">La publication sera possible après vérification du paiement Orange Money et validation du contenu.</p>
+<label>Vidéo (1 à 60 secondes)<input id="video" type="file" accept="video/*" required></label><p id="duration" class="muted">Durée : en attente de sélection</p>
+<label>Votre nom public<input id="creator" maxlength="60" required placeholder="Votre nom"></label>
+<label>Ville ou lieu<input id="place" maxlength="80" required placeholder="Ex. : Mbujimayi"></label>
+<label>Type d'événement<select id="eventType" required><option value="">Choisir</option><option>Anniversaire</option><option>Mariage</option><option>Fiançailles</option><option>Remise de diplôme</option><option>Baptême</option><option>Autre célébration</option></select></label>
+<label>Petit message<textarea id="message" rows="3" maxlength="240" placeholder="Présentez ce beau moment…"></textarea></label>
+<div class="price-row"><span>Prix calculé automatiquement</span><strong id="price">— FC</strong></div>
+<button class="primary full" type="submit">Continuer</button><p class="muted tiny">Cette version ne collecte aucun paiement et n'envoie pas encore de vidéo. Ne communiquez jamais votre code secret Orange Money.</p><p id="status" class="status" role="status"></p></form></dialog>
+<script src="./app.js"></script>
+</body></html>
